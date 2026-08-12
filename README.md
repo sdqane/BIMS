@@ -1,4 +1,4 @@
-# BIMS — Banking Invoice Management System
+# BIMS
 
 Enterprise PHP 8.2+ native MVC application for a multi-branch financial
 institution. This is the authoritative installation and upgrade guide; keep it
